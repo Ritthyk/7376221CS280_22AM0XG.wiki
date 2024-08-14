@@ -84,12 +84,56 @@ docker run -itd -p 80:80 nginx
 ### docker history
 ![Screenshot 2024-08-13 094635](https://github.com/user-attachments/assets/809844b5-b357-4485-8149-957796d7ea31)
 
+## 12. Docker Compose Commands
+### Create compose.yml for ritthyk/flsk-app and nginx
+![image](https://github.com/user-attachments/assets/9fbb8724-9fac-45fd-9a58-28fde0059c61)
+* docker compose version
+![Screenshot 2024-08-13 143215](https://github.com/user-attachments/assets/57e0ff4a-d58d-4801-bde6-ea50b1594fc2)
+* docker compose up
+![Screenshot 2024-08-13 143443](https://github.com/user-attachments/assets/f59ef852-945e-4ad0-874f-a70b87a0dfdf)
 
+* docker compose ps
+![Screenshot 2024-08-13 143456](https://github.com/user-attachments/assets/98b182de-c00c-4936-ab13-9654aa49ed13)
 
-ml-app-build
+* docker compose down
+![Screenshot 2024-08-13 144300](https://github.com/user-attachments/assets/0d1b9e07-d7ad-4892-b906-6d2d197ad6ca)
+
+* docker compose logs
+* docker compose restart
+* docker compose history
+* docker compose up -d
+![Screenshot 2024-08-13 144238](https://github.com/user-attachments/assets/8ca8354c-dc72-4afc-848a-eeb26735870b)
+
+## 13. Simple Machine Learning Application
+### app.py
+![Screenshot 2024-08-14 113754](https://github.com/user-attachments/assets/da1cb107-a365-4ce3-bc06-cc7014dda36f)
+
+## 14. Dockerfile for ML APP
+### Dockerfile
+![Screenshot 2024-08-14 113850](https://github.com/user-attachments/assets/978b0cee-b445-4030-b534-1c2cd3ea3883)
+
+## 15. ml-app-build
+* docker build -t ritthyk/ml-app
 ![image](https://github.com/user-attachments/assets/cf87c19a-f094-4819-9d9e-87bbe60c015c)
-ml-app-run
+
+## 16. ml-app-run
+* docker run -it ritthyk/ml-app
 ![image](https://github.com/user-attachments/assets/f9a411c5-f1ee-4220-bc6e-7f3c1094c6f8)
-ml-app-push
+
+## 17. ml-app-push
 ![image](https://github.com/user-attachments/assets/c1f9e702-12a5-447e-b765-8dd04ca0a5ec)
+
+## 18. Compose file for flask-app and ml-app
+![image](https://github.com/user-attachments/assets/c2371d6a-c266-45cc-8e20-28274b0ea72a)
+
+## 19. docker compose up
+![image](https://github.com/user-attachments/assets/a6a20bca-82a7-4af3-923f-0c8e24604707)
+
+## 20. Output for both flask-app and ml-app
+### FLASK APP OUTPUT
+![image](https://github.com/user-attachments/assets/0eb3b9d3-bfcc-40f4-aebd-b68d6cd3a6ca)
+
+### ML APP OUTPUT
+![image](https://github.com/user-attachments/assets/abd935a7-1e59-463e-b99c-87de129af49b)
+ 
 
